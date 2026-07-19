@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Angular build
+frontend/dist/
+
+# Backend build
+backend/dist/
+
+# Environment files
+.env
+frontend/.env
+backend/.env
+
+# IDE
+.vscode/
+
+# Logs
+*.log
